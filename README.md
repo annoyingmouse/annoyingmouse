@@ -1,8 +1,8 @@
 # Hi there, I'm annoyingmouse (Dominic Myers)
 
+[![Test](https://github.com/annoyingmouse/ForgeMap/actions/workflows/test.yml/badge.svg)](https://github.com/annoyingmouse/ForgeMap/actions/workflows/test.yml)
+
 [![en-git stats](https://en-git.onrender.com/widget/annoyingmouse?type=full&theme=dark)](https://en-git.vercel.app/stats/annoyingmouse)
-
-
 
 [![Dom's github stats](https://github-readme-stats.vercel.app/api?username=annoyingmouse&count_private=true&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
